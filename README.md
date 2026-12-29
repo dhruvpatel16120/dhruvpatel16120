@@ -4,8 +4,8 @@
 <div align="center">
   <a href="https://dhruvpatelofficial.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvpatel16120/dhruvpatel16120/main/dark.svg">
-      <img alt="GitHub Profile README" src="https://raw.githubusercontent.com/dhruvpatel16120/dhruvpatel16120/main/light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/dhruvpatel16120/dhruvpatel16120/blob/021651d1210037631965fcf81e134f73a2e7e3f5/dark.svg">
+      <img alt="GitHub Profile README" src="https://github.com/dhruvpatel16120/dhruvpatel16120/blob/021651d1210037631965fcf81e134f73a2e7e3f5/light.svg" width="100%">
     </picture>  
   </a>
 </div>
